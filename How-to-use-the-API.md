@@ -48,7 +48,7 @@ public class ExampleConfig {
 ````
 
 ### Config Registration
-Regsiter your Config throught the SimpleConfigRegistry 
+Regsiter your Config throught the SimpleConfigRegistry, when you choose the register(mod_id, SimpleConfigBuilder) Method the Mod ID will be used as the Filename.
 <details>
 <summary>Fabric</summary>
 
