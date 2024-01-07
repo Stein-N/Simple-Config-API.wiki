@@ -76,7 +76,7 @@ public class ExampleConfigMod implements ModInitializer {
 import net.minecraftforge.fml.common.Mod;
 import net.xstopho.simpleconfig.api.SimpleConfigRegistry;
 
-@Mod(„examplemod“)
+@Mod("examplemod")
 public class SimpleConfig {
 
     public SimpleConfig() {
